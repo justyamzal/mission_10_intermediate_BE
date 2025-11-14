@@ -15,6 +15,6 @@ export const db = mysql.createPool({
 });
 
 export async function q(sql, params = {}) {
-    const [rows] = await pool.execute(sql, params);
+    const [rows] = await db.execute(sql, params);
     return rows;
 }
